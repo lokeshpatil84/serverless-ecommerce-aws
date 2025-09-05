@@ -18,9 +18,15 @@ go.work
 # Terraform files
 terraform/.terraform/
 terraform/.terraform.lock.hcl
-terraform/terraform.tfstate
-terraform/terraform.tfstate.backup
+terraform/terraform.tfstate*
 terraform/*.zip
+
+# Test files
+response.json
+test-payload.json
+
+# Windows batch files (use shell scripts instead)
+*.bat
 
 # Environment files
 .env

@@ -83,18 +83,21 @@ chmod +x scripts/deploy.sh
 ├── cmd/
 │   ├── api/                 # Main API Lambda function
 │   └── image-processor/     # Image processing Lambda
-├── pkg/
-│   ├── auth/               # Authentication handlers
-│   ├── catalogs/           # Product catalog handlers
-│   ├── orders/             # Order management handlers
-│   ├── payments/           # Payment processing handlers
-│   └── utils/              # Utility functions
+├── frontend/               # Frontend HTML/JS files
+│   ├── index.html          # Main HTML file
+│   └── app.js              # Frontend JavaScript
 ├── scripts/
 │   ├── build.sh            # Build script
-│   └── deploy.sh           # Deployment script
+│   ├── deploy.sh           # Deployment script
+│   └── upload-sample-data.sh # Sample data upload
 ├── terraform/              # Infrastructure as Code
+│   ├── main.tf             # Main Terraform configuration
+│   └── variables.tf        # Terraform variables
+├── bin/                    # Compiled binaries (generated)
 ├── .env                    # Environment variables
+├── .env.example            # Environment variables template
 ├── go.mod                  # Go module file
+├── sample-data.json        # Sample product data
 └── README.md
 ```
 
