@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Headphones",
+    "description": "High-quality wireless headphones with noise cancellation",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop",
+    "category": "Electronics",
+    "stock": 50
+  },
+  {
+    "id": "2", 
+    "name": "Smart Watch",
+    "description": "Fitness tracking smartwatch with heart rate monitor",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=200&fit=crop",
+    "category": "Electronics",
+    "stock": 30
+  },
+  {
+    "id": "3",
+    "name": "Coffee Mug",
+    "description": "Premium ceramic coffee mug with ergonomic handle",
+    "price": 15.99,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=300&h=200&fit=crop",
+    "category": "Home",
+    "stock": 100
+  },
+  {
+    "id": "4",
+    "name": "Laptop Backpack",
+    "description": "Durable laptop backpack with multiple compartments",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=200&fit=crop",
+    "category": "Accessories",
+    "stock": 25
+  },
+  {
+    "id": "5",
+    "name": "Bluetooth Speaker",
+    "description": "Portable Bluetooth speaker with excellent sound quality",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=200&fit=crop",
+    "category": "Electronics",
+    "stock": 40
+  }
+]
